@@ -44,7 +44,7 @@ export default function Unlock({ onUnlock }) {
     return (
         <div className="center h-full flex-col gap-4 p-4">
             <div className="text-center mb-4">
-                <div className="icon-lock mx-auto mb-2 text-primary" style={{ fontSize: '32px' }}>🔒</div>
+                <img src="/assets/lock.png" alt="Locked" className="mx-auto mb-4" style={{ width: '96px', height: '96px', objectFit: 'contain', filter: 'drop-shadow(0 0 15px rgba(59, 130, 246, 0.4))' }} />
                 <h1>Unlock Vault</h1>
             </div>
 
